@@ -6,9 +6,7 @@ public class Config {
     public static final ModConfigSpec.Builder BUILDER = new ModConfigSpec.Builder();
     public static final ModConfigSpec.IntValue HOVER_CONSUMPTION =
             BUILDER.comment("How many seconds does it take to consume 1 saturation when hovering?",
-                            "Disabled when set to 0",
-                            "Range: >=0",
-                            "Default: 60")
+                            "Disabled when set to 0")
                     .defineInRange("hoverConsumptionInterval", 60, 0, Integer.MAX_VALUE);
     public static final ModConfigSpec.IntValue HORIZONTAL_CONSUMPTION =
             BUILDER.comment("", "How many meters can a player fly horizontally before 1 saturation is consumed?",
